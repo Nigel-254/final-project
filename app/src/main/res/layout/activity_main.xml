@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#DBCBF6"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp"
+        android:text="FARM PRODUCT MANAGEMENT"
+        android:textColor="#1E7A2A"
+        android:textSize="40sp" />
+
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginBottom="30dp"
+        android:src="@drawable/ic_add" />
+
+    <Button
+        android:id="@+id/button_add_product"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:backgroundTint="#1047D5"
+        android:text="+ Add product"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/button_view_products"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:backgroundTint="#1047D5"
+        android:text="View products"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/button_update_products"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:backgroundTint="#1047D5"
+        android:text="Update products"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/button_delete_products"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#1047D5"
+        android:text="Delete products"
+        android:textColor="@color/white" />
+</LinearLayout>
+
